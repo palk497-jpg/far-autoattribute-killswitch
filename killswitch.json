@@ -1,0 +1,12 @@
+{
+ "payload": {
+  "allowed": [],
+  "blocked": [],
+  "enabled": true,
+  "issued": "2026-12-08T12:10:59Z",
+  "mode": "blocklist",
+  "offline_grace_days": 7,
+  "seq": 1
+ },
+ "sig": "33491f0ccaadd4afd9c570a577587563f8e7acb4a31151329d366aadaa649a0f2cdfa56f694144d4b09d3837f58b34d18a20fbf2b307dc77d7d07916c76aad06"
+}
