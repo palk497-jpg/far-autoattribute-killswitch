@@ -2,7 +2,7 @@
  "payload": {
   "allowed": [],
   "blocked": [],
-  "enabled": false,
+  "enabled": true,
   "issued": "2026-12-08T12:10:59Z",
   "mode": "blocklist",
   "offline_grace_days": 7,
